@@ -1,1 +1,1 @@
-# tranlator
+# tranlator این نیست
